@@ -1,0 +1,18 @@
+[project]
+name = "populous-tui"
+version = "0.1.0"
+description = "Terminal-native Populous-style god game, clean-room Python"
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=0.80,<10",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["populous_tui"]
+
+[tool.setuptools.package-data]
+populous_tui = ["tui.tcss"]

@@ -1,0 +1,68 @@
+Screen {
+    background: #050505;
+}
+
+#body {
+    height: 1fr;
+}
+
+#map-col {
+    width: 3fr;
+    height: 1fr;
+}
+
+#side {
+    width: 40;
+    height: 1fr;
+    border-left: solid #443;
+}
+
+MapView {
+    height: 1fr;
+    border: solid #665;
+    background: #000;
+}
+
+#flash-bar {
+    height: 1;
+    background: #1a1610;
+    color: #eec;
+    padding: 0 1;
+}
+
+#log {
+    height: 10;
+    border: solid #443;
+    background: #05050a;
+}
+
+StatusPanel, PowersPanel, TribePanel {
+    height: auto;
+    border: solid #443;
+    padding: 0 1;
+    background: #111;
+}
+
+StatusPanel  { border-title-color: #dd6; }
+PowersPanel  { border-title-color: #dd6; }
+TribePanel   { border-title-color: #dd6; }
+
+HelpScreen, TutorialScreen, LegendScreen, GameOverScreen {
+    align: center middle;
+}
+HelpScreen > Vertical,
+TutorialScreen > Vertical,
+LegendScreen > Vertical,
+GameOverScreen > Vertical {
+    width: 72;
+    height: 26;
+    border: double #cc8;
+    background: #111;
+    padding: 1 2;
+}
+
+GameOverScreen > Vertical {
+    border: double #ff6;
+    width: 50;
+    height: 14;
+}

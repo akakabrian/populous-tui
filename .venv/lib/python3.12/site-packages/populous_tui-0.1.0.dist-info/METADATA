@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: populous-tui
+Version: 0.1.0
+Summary: Terminal-native Populous-style god game, clean-room Python
+Requires-Python: >=3.10
+Requires-Dist: textual<10,>=0.80
