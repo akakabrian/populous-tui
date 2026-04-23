@@ -94,7 +94,11 @@ NEIGHBOURS_8 = ((-1, -1), (0, -1), (1, -1),
                 (-1, 1),  (0, 1),  (1, 1))
 
 
-@dataclass
+# Walker/Hut use identity equality (eq=False) — we routinely call
+# `list.remove(obj)` and `obj in self.walkers`, and field-based equality
+# would wrongly match a different unit that happens to share all field
+# values. Identity semantics are what the callers actually want.
+@dataclass(eq=False)
 class Walker:
     x: int
     y: int
@@ -107,7 +111,7 @@ class Walker:
     target_hut: int = -1
 
 
-@dataclass
+@dataclass(eq=False)
 class Hut:
     x: int
     y: int
